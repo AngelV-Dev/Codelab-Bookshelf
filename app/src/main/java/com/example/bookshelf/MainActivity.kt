@@ -1,4 +1,4 @@
-package com.example.codelab_bookshelf
+package com.example.bookshelf
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,7 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.codelab_bookshelf.ui.theme.CodelabBookshelfTheme
+import com.example.bookshelf.ui.theme.CodelabBookshelfTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

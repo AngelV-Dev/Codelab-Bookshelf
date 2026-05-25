@@ -1,4 +1,4 @@
-package com.example.codelab_bookshelf
+package com.example.bookshelf
 
 import org.junit.Test
 
