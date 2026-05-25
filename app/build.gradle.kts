@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.codelab_bookshelf"
+        applicationId = "com.example.bookshelf"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

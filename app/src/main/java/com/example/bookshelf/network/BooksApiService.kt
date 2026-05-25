@@ -9,7 +9,4 @@ import retrofit2.http.Query
 interface BooksApiService {
     @GET("volumes")
     suspend fun searchBooks(@Query("q") query: String): QueryResponse
-
-    @GET("volumes/{volumeId}")
-    suspend fun getBookDetails(@Path("volumeId") volumeId: String): BookItem
 }

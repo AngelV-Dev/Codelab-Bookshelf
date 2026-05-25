@@ -46,7 +46,9 @@ fun BookCard(book: BookItem) {
             .aspectRatio(0.7f), // Proporción tipo libro
         elevation = CardDefaults.cardElevation(defaultElevation = 8.dp)
     ) {
+        // Dentro de BookCard
         val imageUrl = book.volumeInfo?.imageLinks?.httpsThumbnail
+            ?.replace("http:", "https:")
         if (!imageUrl.isNullOrEmpty()) {
             AsyncImage(
                 model = ImageRequest.Builder(context = LocalContext.current)

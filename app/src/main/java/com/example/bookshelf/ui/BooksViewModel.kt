@@ -22,17 +22,16 @@ class BooksViewModel(private val booksRepository: BooksRepository) : ViewModel()
         private set
 
     init {
-        getBooks("historia del arte")
+        getBooks("jazz history")
     }
 
-    fun getBooks(query: String) {
+    fun getBooks(query: String = "android") {
         viewModelScope.launch {
             booksUiState = BooksUiState.Loading
             booksUiState = try {
                 BooksUiState.Success(booksRepository.getBooks(query))
-            } catch (e: IOException) {
-                BooksUiState.Error
-            } catch (e: HttpException) {
+            } catch (e: Exception) {
+                android.util.Log.e("BOOKS_DEBUG", "Error capturado en VM: ${e.message}")
                 BooksUiState.Error
             }
         }
